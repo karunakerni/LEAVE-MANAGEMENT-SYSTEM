@@ -8,6 +8,7 @@
     <test name="LeaveServiceTests">
         <classes>
             <class name="com.example.leavemanagement.LeaveServiceTestNG"/>
+            <class name="com.example.leavemanagement.tests.LeavePomTestNG"/>
         </classes>
     </test>
 </suite>
